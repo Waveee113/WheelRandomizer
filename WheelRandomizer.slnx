@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="WheelRandomizer/WheelRandomizer.vcxproj" Id="22ae8fcc-f941-4eca-9433-4b37d59f529f" />
+</Solution>
